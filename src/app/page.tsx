@@ -1,4 +1,4 @@
-
+ 
 import AnimatedSection from "@/components/common/animated-section";
 import DayInTheLife from "@/components/landing/day-in-the-life";
 import Features from "@/components/landing/features";

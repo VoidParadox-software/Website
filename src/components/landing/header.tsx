@@ -3,7 +3,7 @@
 
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetDescription, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { Menu } from "lucide-react";
 import { useState } from "react";
 
@@ -75,6 +75,9 @@ export default function Header() {
                 </SheetTrigger>
                 <SheetContent side="right" className="w-[240px]">
                     <SheetTitle className="sr-only">Mobile Navigation Menu</SheetTitle>
+                    <SheetDescription className="sr-only">
+                        A list of links to navigate the website.
+                    </SheetDescription>
                     <div className="flex flex-col items-center h-full pt-16">
                         <nav className="flex flex-col items-center gap-6">
                              {navLinks.map(link => (
